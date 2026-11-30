@@ -3,7 +3,7 @@ Power BI, DAX, Star Schema, Power Query, ETL, T-SQL, Excel
 
 An interactive Power BI report that shows how a sales organization is performing: how healthy the pipeline is, where deals are won or lost, and which salespeople, customers and products drive revenue.
 
-**[View the full report as a PDF](pdf/Sales%20Analytics%20Report.pdf)**
+**[View the full report as a PDF](CRM Sales Report.pdf)**
 
 **Built with:** Power BI Desktop · DAX · Power Query · Star Schema Modeling · SQL Server (T-SQL)
 
