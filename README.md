@@ -3,8 +3,6 @@ Power BI, DAX, Star Schema, Power Query, ETL, T-SQL, Excel
 
 An interactive Power BI report that shows how a sales organization is performing: how healthy the pipeline is, where deals are won or lost, and which salespeople, customers and products drive revenue.
 
-**[View the full report as a PDF](CRM Sales Report.pdf)**
-
 **Built with:** Power BI Desktop · DAX · Power Query · Star Schema Modeling · SQL Server (T-SQL)
 
 ---
@@ -71,7 +69,7 @@ The Date table has two relationships to the pipeline. `close_date` is the main o
 | Estimated Open Pipeline Value | Open deals valued at product list price |
 | Stalled Opportunities | Open Engaging deals older than the average sales cycle |
 
-See **[docs/dax_measures.md](docs/dax_measures.md)** for every formula, with plain-English explanations and the expected values.
+
 
 ## Report Pages
 
@@ -116,8 +114,6 @@ The data has no sales targets, and lost or open deals have no real value. Becaus
 - **The funnel is a snapshot** of each deal's current stage, not a timed conversion funnel, because there is no stage history.
 
 ## SQL
-
-[sql/sales_pipeline_queries.sql](sql/sales_pipeline_queries.sql) has 19 beginner-friendly T-SQL queries that reproduce the main KPIs (data checks, headline KPIs, monthly and quarterly trends, product, team and customer performance, stalled deals). Each query lists the result you should get.
 
 ## Repository Structure
 
